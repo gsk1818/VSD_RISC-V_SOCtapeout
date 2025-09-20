@@ -1,5 +1,4 @@
-# 🚀 Week 0: VLSI System Design (VSD) Program Foundation & Tool Setup
-
+# 🚀 Week 0: Getting Started With EDA Tools and SOC Design
 <div align="center">
 
 ![VLSI](https://img.shields.io/badge/VLSI-System%20Design-blue?style=for-the-badge&logo=chip)
@@ -13,8 +12,7 @@ Welcome to my **VLSI System Design (VSD) Program** repository! This week focused
 ---
 
 ## 🎯 **System and Virtual Machine Configuration**
-
-To ensure optimal performance, I configured a **Virtual Machine (VM)** with the following specifications:
+I installed ubuntu on my virtual machine with the following specs.
 
 <div align="center">
 
@@ -30,7 +28,7 @@ To ensure optimal performance, I configured a **Virtual Machine (VM)** with the 
 
 ## ⚙️ **Tool Installation & Verification**
 
-The following tools were installed for RTL synthesis, simulation, circuit analysis, and layout design. Below are the installation steps and verification commands.
+The following tools were installed for RTL synthesis, simulation, circuit analysis, and layout design. Below are the installation steps I followed.
 
 <div align="center">
 
@@ -121,17 +119,6 @@ $ sudo apt install gtkwave
 
 </div>
 ---
-
-<div align="center">
-
-## 🎉 **Installation Summary**
-
-| Tool | Status | Primary Use |
-|------|--------|-------------|
-| 🧠 **Yosys** | ✅ Complete | RTL Synthesis |
-| 📟 **Iverilog** | ✅ Complete | Verilog Simulation |
-| 📊 **GTKWave** | ✅ Complete | Waveform Analysis |
-
 ### 🚀 **Environment Ready for VLSI Design Journey!**
 
 </div>
@@ -140,7 +127,7 @@ $ sudo apt install gtkwave
 
 <div align="center">
 
-**📂 Repository:** [VSD_RISC-V_SOCtapeout](https://github.com/gsk1818/VSD-RISC-V-SOCtapeout)  
+**📂 Repository:** [VSD_RISC-V_SOCtapeout](https://github.com/gsk1818/VSD_RISC-V_SOCtapeout)  
 **👨‍💻 Author:** [gsk1818](https://github.com/gsk1818)  
 **📚 Program:** VLSI System Design (VSD)
 </div>
